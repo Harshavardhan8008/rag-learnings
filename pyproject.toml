@@ -1,0 +1,12 @@
+[project]
+name = "ragapplication"
+version = "0.1.0"
+description = "Rag application is created by me to learn complete Rag building"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.2",
+    "openai>=2.30.0",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.42.0",
+]
